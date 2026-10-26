@@ -39,7 +39,7 @@ List of some SideWinder devices:
     X03-65739 SideWinder Pedals                     Pedals              PS/2
     X04-97607 SideWinder Force Feedback Wheel       Wheel               USB
     X04-74735 SideWinder Pedals                     Pedals              RJ11
-    x04-74734 SideWinder  Racing Wheel                Wheel               USB
+    x04-74734 SideWinder Racing Wheel               Wheel               USB
     X04-74735 SideWinder Pedals                     Pedals              RJ11
         90873 SideWinder game pad                   Gamepad             Gameport
     X03-57019 SideWinder Freestyle Pro              Gamepad             Gameport
