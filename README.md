@@ -3,19 +3,19 @@ collection of bits from my travels
 
 MS Sidewinder Force Feedback Pro to Pro Micro Pinout for adapt-ffb-joy
 
-| FFP Pin No | FFP Wire Color | 32u4 Pin | Pro Micro Pin | Series Resistor |
+| FFP Pin No | FFP Wire Color | Gameport Pin | 32u4 Pin | Pro Micro Pin | Series Resistor |
 |---|---|---|---|---|---|
-| 1 | Red | 1 | VCC | - | VCC |
-| 2 | Black | 4.5 | GND | - | GND |
-| 3 | Light Blue | 12 | PD3 | - | TXO |
-| 4 | nc | 2 | PD0 | - | D3 |
-| 5 | Purple | 2 | PD0 | - | D3 |
-| 6 | Dark Blue | 5 | PB1 | - | D9 |
-| 7 | Green | 10 | PB2 | - | D16 |
-| 8 | - | 14 | PB3 | - | D14 |
-| 9 | - | 11 | PB4 | - | D8 / 2k2 |
+| 1 | Red | 1 | VCC | VCC | - |
+| 2 | Black | 4, 5 | GND | GND | - |
+| 3 | Light Blue | 12 | PD3 | TXO | 220R |
+| 4 | nc | - | - | - | - |
+| 5 | Purple | 2 | PD0 | D3 | - |
+| 6 | Dark Blue | 7 | PB1 | D15 | - |
+| 7 | Green | 10 | PB2 | D16 | - |
+| 8 | Yellow | 14 | PB3 | D14 | - |
+| 9 | White | 11 | PB4 | D8/A8 | 2k2 |
 | 10 | Shield | Shield | - | - | - |
-| 11 | Gray | - | PB5 | - | D9/A9 / 2k2 |
+| 11 | Gray | 3 | PB5 | D9/A9 | 2k2 |
 
 
 List of some SideWinder devices:
