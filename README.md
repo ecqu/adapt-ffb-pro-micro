@@ -2,6 +2,7 @@
 collection of bits from my travels
 
 List of some SideWinder devices:
+
        PartNo Model name                            Type                Conector
         91853 SideWinder                            Joystick            Gameport, older
         96679 SideWinder                            Joystick            Gameport, older Black button
