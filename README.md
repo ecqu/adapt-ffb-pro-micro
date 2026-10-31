@@ -20,16 +20,16 @@ MS Sidewinder Force Feedback Pro to Pro Micro Pinout for adapt-ffb-joy
 
 List of some SideWinder devices:
 
-       PartNo Model name                            Type                Conector
-        91853 SideWinder                            Joystick            Gameport, older
-        96679 SideWinder                            Joystick            Gameport, older Black button
-        63545 SideWinder 3D Pro                     Joystick            Gameport, older
+       PartNo Model name                            Type                Connector
+        91853 SideWinder                            Joystick            Gameport
+        96679 SideWinder                            Joystick            Gameport
+        63545 SideWinder 3D Pro                     Joystick            Gameport
         97462 Sidewinder 3D Pro Plus                Joystick            Gameport, no FFB
         96755 SideWinder Force Feedback Pro         Joystick            Gameport
     X03-57540 SideWinder Precision Pro              Joystick            Gameport/Dongle USB, no FFB
     X05-92622 SideWinder Force Feedback 2           Joystick            USB
     X05-63776 SideWinder Force Feedback 2           Joystick            USB
-    X05-63511 SideWinder Precision 2                Joystick            USB, no FFB
+    X05-63511 SideWinder Precision 2                Joystick            USB
     X05-92624 SideWinder Presision 2 Joystick       Joystick            USB
     X08-58015 SideWinder Presision 2 Joystick       Joystick            USB
     X05-92626 SideWinder Joystick                   Joystick            USB
@@ -53,3 +53,7 @@ List of some SideWinder devices:
     X05-92882 SideWinder Game Voice                 Headset             USB, 3.5mm
     X817172-001 Sidewinder X6 keyboard              Keyboard            USB
 
+
+    
+    
+Left handed handle: https://www.thingiverse.com/thing:6508446
