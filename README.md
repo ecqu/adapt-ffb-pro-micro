@@ -1,7 +1,7 @@
 # adapt-ffb-joy-pro-micro
 collection of bits from my travels
 
-MS Sidewinder Force Feedback Pro to Pro Micro Pinout for adapt-ffb-joy
+MS Sidewinder Force Feedback Pro to 32u4 Pro Micro 5V Pinout for adapt-ffb-joy
 
 | FFP Pin No | FFP Wire Color | Gameport Pin | 32u4 Pin | Pro Micro Pin | Series Resistor |
 |---|---|---|---|---|---|
@@ -55,5 +55,6 @@ List of some SideWinder devices:
 
 
     
+
     
-Left handed handle: https://www.thingiverse.com/thing:6508446
+Left handed handle for FFP (probably fits 3D Pro Plus, Precision Pro): https://www.thingiverse.com/thing:6508446
