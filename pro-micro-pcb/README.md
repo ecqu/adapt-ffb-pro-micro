@@ -1,3 +1,3 @@
 # Adapt FFB Pro Micro
 
-![FFB Pro Micro PCB](https://raw.githubusercontent.com/ecqu/adapt-ffb-pro-micro/main/pro-micro-pcb/ffb-adapt-pro-micro.png)
+![FFB Pro Micro PCB](ffb-adapt-pro-micro.png)
