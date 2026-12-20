@@ -2,6 +2,8 @@
 collection of bits from my travels
 continued at https://github.com/ecqu/sidewiber
 
+In this repo i have put my tinkering with the adapt-ffb-joy, pcb designs for adapter, 3d model for rudimentary case.
+
 MS Sidewinder Force Feedback Pro to 32u4 Pro Micro 5V Pinout for adapt-ffb-joy
 
 | FFP Pin No | FFP Wire Color | Gameport Pin | 32u4 Pin | Pro Micro Pin | Series Resistor |
