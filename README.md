@@ -1,8 +1,10 @@
 # adapt-ffb-pro-micro
-collection of bits from my travels
-continued at https://github.com/ecqu/sidewiber
+In this repo i have put my tinkering with the adapt-ffb-joy, 32u4 pro micro 5v 16Mhz pcb designs for adapter, 3d model for rudimentary case.
+continued with rp2040 at https://github.com/ecqu/sidewiber
 
-In this repo i have put my tinkering with the adapt-ffb-joy, pcb designs for adapter, 3d model for rudimentary case.
+
+
+Collection of bits from my travels:
 
 MS Sidewinder Force Feedback Pro to 32u4 Pro Micro 5V Pinout for adapt-ffb-joy
 
