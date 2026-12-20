@@ -1,3 +1,3 @@
 # Adapt FFB Pro Micro
 
-![FFB Pro Micro PCB](ffb-adapt-pro-micro.png)
+![32u4 5v 16Mhz Pro Micro PCB](ffb-adapt-pro-micro.png)
